@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="palla_collisione.vcxproj" Id="c6281fa3-cf5b-4a04-8f92-44e1b1712825" />
+</Solution>
